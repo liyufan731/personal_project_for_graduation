@@ -1,0 +1,140 @@
+{
+  "domains": [
+    {
+      "id": "D01",
+      "name": "数与数量",
+      "concepts": [
+        { "id": "C01", "name": "数字认知" },
+        { "id": "C02", "name": "数量比较" },
+        { "id": "C03", "name": "数序与对应" }
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "空间与形状",
+      "concepts": [
+        { "id": "C04", "name": "基础图形认知" },
+        { "id": "C05", "name": "图形属性辨识(边/角/区直)" },
+        { "id": "", "name": "方向与空间位置(上下左右前后中间)" }
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "测量",
+      "concepts": [
+        { "id": "C06", "name": "长短比较" },
+        { "id": "C10", "name": "高矮比较" },
+        { "id": "C11", "name": "重量比较"},
+        { "id": "", "name": "时间与钟面"}
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "模式与归纳",
+      "concepts": [
+        { "id": "C07", "name": "关系排序(大小/长短/高矮)" },
+        { "id": "", "name": "重复模式(ABAB)" },
+        { "id": "", "name": "简单类别推理" }
+      ]
+    },
+    {
+      "id": "D05",
+      "name": "数据分析",
+      "concepts": [
+        { "id": "C08", "name": "按颜色/形状/大小分类" },
+        { "id": , "name": "简单统计(点数记录)"},
+        { "id": , "name": "统计结果描述(红色最多)"}
+      ]
+    },
+    {
+      "id": "D06",
+      "name": "运算与推理",
+      "concepts": [
+        { "id": "", "name": "情景加减法" },
+        { "id": "", "name": "图形加减法" },
+        { "id": "", "name": "简单加减法" },
+        { "id": "", "name": "初步逻辑推理" }
+      ]
+    }
+  ],
+
+  "cognitive_stages": [
+    { "id": "CS01", "name": "记忆" },
+    { "id": "CS02", "name": "理解" },
+    { "id": "CS03", "name": "应用" }
+  ],
+
+  "knowledge_nodes": [
+    { "id": "K001", "name": "认识数字1-5", "domain_id": "D01", "concept_id": "C01", "age_range": "3-4岁", "difficulty": 0.2, "importance": 0.9, "cognitive_stage": "CS01" },
+    { "id": "K002", "name": "认识数字6-10", "domain_id": "D01", "concept_id": "C01", "age_range": "4-5岁", "difficulty": 0.3, "importance": 0.95, "cognitive_stage": "CS01" },
+    { "id": "K003", "name": "数字排序1-10", "domain_id": "D01", "concept_id": "C01", "age_range": "4-5岁", "difficulty": 0.5, "importance": 0.85, "cognitive_stage": "CS02" },
+
+    { "id": "K004", "name": "比较多少1-5", "domain_id": "D01", "concept_id": "C02", "age_range": "3-4岁", "difficulty": 0.3, "importance": 0.9, "cognitive_stage": "CS02" },
+    { "id": "K005", "name": "比较多少1-10", "domain_id": "D01", "concept_id": "C02", "age_range": "4-5岁", "difficulty": 0.5, "importance": 0.9, "cognitive_stage": "CS02" },
+
+
+    { "id": "K006", "name": "一一对应（简单）", "domain_id": "D01", "concept_id": "C03", "age_range": "3-4岁", "difficulty": 0.3, "importance": 0.85, "cognitive_stage": "CS02" },
+    { "id": "K007", "name": "一一对应（进阶）", "domain_id": "D01", "concept_id": "C03", "age_range": "4-5岁", "difficulty": 0.5, "importance": 0.9, "cognitive_stage": "CS03" },
+
+    { "id": "K008", "name": "认识圆形", "domain_id": "D02", "concept_id": "C04", "age_range": "3-4岁", "difficulty": 0.2, "importance": 0.75, "cognitive_stage": "CS01" },
+    { "id": "K009", "name": "认识三角形", "domain_id": "D02", "concept_id": "C04", "age_range": "3-4岁", "difficulty": 0.25, "importance": 0.8, "cognitive_stage": "CS01" },
+    { "id": "K010", "name": "认识正方形", "domain_id": "D02", "concept_id": "C04", "age_range": "4-5岁", "difficulty": 0.3, "importance": 0.85, "cognitive_stage": "CS01" },
+    { "id": "K011", "name": "认识长方形", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "K012", "name": "认识球体", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "K013", "name": "认识正方体", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "K014", "name": "认识圆柱体", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+
+    { "id": "", "name": "认识边角", "domain_id": "D02", "concept_id": "C05", "age_range": "3-4岁", "difficulty": 0.3, "importance": 0.7, "cognitive_stage": "CS02" },
+    { "id": "", "name": "认识区直", "domain_id": "D02", "concept_id": "C05", "age_range": "4-5岁", "difficulty": 0.5, "importance": 0.85, "cognitive_stage": "CS02" },
+
+    { "id": "", "name": "认识前后中间", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "认识上下左右", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+
+    { "id": "", "name": "比较长短", "domain_id": "D03", "concept_id": "C06", "age_range": "4-5岁", "difficulty": 0.4, "importance": 0.8, "cognitive_stage": "CS02" },
+    { "id": "", "name": "比较高矮", "domain_id": "D03", "concept_id": "C06", "age_range": "5-6岁", "difficulty": 0.6, "importance": 0.85, "cognitive_stage": "CS03" },
+    { "id": "", "name": "比较重量", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "时间认知(早中晚/昨今明)", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "初步理解钟面(不要求读时间)", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+
+
+    { "id": "", "name": "按大小排序", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "按长短排序", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "按高矮排序", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+
+
+    { "id": "", "name": "重复ABAB模式", "domain_id": "D04", "concept_id": "C07", "age_range": "4-5岁", "difficulty": 0.4, "importance": 0.8, "cognitive_stage": "CS02" },
+    { "id": "", "name": "重复ABCABC模式", "domain_id": "D04", "concept_id": "C07", "age_range": "5-6岁", "difficulty": 0.6, "importance": 0.85, "cognitive_stage": "CS03" },
+
+    { "id": "K0", "name": "推理1", "domain_id": "D05", "concept_id": "C08", "age_range": "4-5岁", "difficulty": 0.4, "importance": 0.8, "cognitive_stage": "CS02" },
+    { "id": "K0", "name": "推理2", "domain_id": "D05", "concept_id": "C08", "age_range": "5-6岁", "difficulty": 0.6, "importance": 0.9, "cognitive_stage": "CS03" },
+
+    { "id": "K0", "name": "简单因果关系", "domain_id": "D06", "concept_id": "C09", "age_range": "5-6岁", "difficulty": 0.6, "importance": 0.85, "cognitive_stage": "CS02" },
+
+    { "id": "", "name": "按颜色分类", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "按形状分类", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "按大小分类", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "简单统计(点数记录)", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "统计结果描述(红色最多)", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+
+
+
+    { "id": "", "name": "情景加法", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "情景减法", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "图形加法", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "图形减法", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "简单加法1-5", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "简单减法1-5", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  },
+    { "id": "", "name": "假设推理(如果那么)", "domain_id": "", "concept_id": "", "age_range": "","difficulty": 0, "importance": 0, "cognitive_stage": "CS0"  }
+
+  ],
+
+  "relations": [
+    { "type": "PREREQUISITE", "from": "K002", "to": "K001" },
+    { "type": "PREREQUISITE", "from": "K003", "to": "K002" },
+    { "type": "PREREQUISITE", "from": "K005", "to": "K004" },
+    { "type": "PREREQUISITE", "from": "K007", "to": "K006" },
+    { "type": "PREREQUISITE", "from": "K014", "to": "K013" },
+    { "type": "PREREQUISITE", "from": "K016", "to": "K015" },
+    { "type": "PREREQUISITE", "from": "K018", "to": "K017" }
+  ]
+}
