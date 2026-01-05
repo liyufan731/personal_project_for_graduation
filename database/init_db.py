@@ -1,23 +1,19 @@
 import sqlite3
-from pathlib import Path
 
-DB_PATH = Path(__file__).parent / "learning.db"
-SCHEMA_PATH = Path(__file__).parent / "schema.sql"
-
-
-def init_database():
-    conn = sqlite3.connect(DB_PATH)
+def init_db():
+    conn = sqlite3.connect("learning.db")
     cursor = conn.cursor()
 
-    with open(SCHEMA_PATH, "r", encoding="utf-8") as f:
-        sql_script = f.read()
+    with open("schema.sql", "r", encoding = "utf-8") as f:
+        cursor.executescript(f.read())
+        #插入测试用户
+        cursor.execute("""
+            INSERT OR IGNORE INTO user (user_id, username, age)
+            VALUES (1, 'test_user', 5)
+        """)
 
-    cursor.executescript(sql_script)
-    conn.commit()
-    conn.close()
-
-    print("数据库初始化完成，所有表已创建。")
-
+        conn.commit()
+        conn.close()
 
 if __name__ == "__main__":
-    init_database()
+    init_db()
