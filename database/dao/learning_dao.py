@@ -1,6 +1,11 @@
+import os
 import sqlite3
 
-DB_PATH = "learning.db"
+DB_PATH = os.path.join(
+    os.path.dirname(__file__),
+    "..",
+    "learning.db"
+)
 
 def get_connection():
     return sqlite3.connect(DB_PATH)
