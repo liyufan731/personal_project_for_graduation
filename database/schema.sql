@@ -76,16 +76,13 @@ CREATE TABLE IF NOT EXISTS interest_profile (
 
 -- 学习记录
 CREATE TABLE IF NOT EXISTS learning_record (
-    record_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
     user_id INTEGER NOT NULL,
     knowledge_id TEXT NOT NULL,
-    action_type TEXT,              -- 学习 / 练习 / 测试
-    score REAL,                     -- 得分或正确率
-    duration INTEGER,               -- 学习时长（秒）
-    is_correct INTEGER,             -- 0 / 1
-    record_time DATETIME DEFAULT CURRENT_TIMESTAMP,
-    FOREIGN KEY(user_id) REFERENCES user(user_id)
+    action TEXT NOT NULL,
+    timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
 );
+
 
 --learning_action
 --→ 细粒度过程日志（会话内行为）
