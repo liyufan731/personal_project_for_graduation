@@ -70,16 +70,3 @@ def init_interest_profile(user_id, categories):
 
     conn.commit()
     conn.close()
-
-def get_user_by_username(username):
-    conn = get_connection()
-    cursor = conn.cursor()
-
-    cursor.execute(
-        "SELECT user_id, username, age FROM user WHERE username = ?",
-        (username,)
-    )
-    row = cursor.fetchone()
-    conn.close()
-
-    return row  # None or (user_id, username, age)
