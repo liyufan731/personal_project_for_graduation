@@ -1,10 +1,10 @@
 -- 用户表
 CREATE TABLE IF NOT EXISTS user (
     user_id INTEGER PRIMARY KEY AUTOINCREMENT,
-    username TEXT NOT NULL,
-    age INTEGER,
+    username TEXT NOT NULL UNIQUE,
+    age INTEGER NOT NULL,
     register_time DATETIME DEFAULT CURRENT_TIMESTAMP
-);
+);--设置默认时间为当前时间戳
 
 -- 用户画像
 CREATE TABLE IF NOT EXISTS user_profile (
